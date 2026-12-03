@@ -76,7 +76,7 @@ public class Main {
         for (int i = 1; i < N; i++) {
             Team cur = nations.poll();
             teams[i] = cur;
-            if (teams[i - 1].scoreSum == cur.scoreSum) {
+            if (teams[i - 1].scoreSum == cur.scoreSum && teams[i - 1].gold == cur.gold && teams[i - 1].silver == cur.silver && teams[i - 1].bronze == cur.bronze) {
                 teams[i].rank = teams[i - 1].rank;
                 skipRank++;
             } else {

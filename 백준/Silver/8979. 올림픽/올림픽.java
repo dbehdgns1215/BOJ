@@ -70,14 +70,18 @@ public class Main {
         teams[0] = nations.poll();
         teams[0].rank = 1;
 //        System.out.println(teams[0].idx + "번 국가 " + teams[0].rank + "등 ");
-
+        
+        int skipRank = 1;
+        
         for (int i = 1; i < N; i++) {
             Team cur = nations.poll();
             teams[i] = cur;
             if (teams[i - 1].scoreSum == cur.scoreSum) {
                 teams[i].rank = teams[i - 1].rank;
+                skipRank++;
             } else {
-                teams[i].rank = teams[i - 1].rank + 1;
+                teams[i].rank = teams[i - 1].rank + skipRank;
+                skipRank = 1;
             }
 
 //            System.out.println(teams[i].idx + "번 국가 " + teams[i].rank + "등 ");

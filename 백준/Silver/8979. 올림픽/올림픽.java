@@ -85,12 +85,13 @@ public class Main {
             }
 
 //            System.out.println(teams[i].idx + "번 국가 " + teams[i].rank + "등 ");
-
-            if (i == K - 1) {
-                break;
-            }
         }
         
-        System.out.println(teams[K - 1].rank);
+        for (int i = 0; i < N; i++) {
+        	if (teams[i].idx == K) {
+        		System.out.println(teams[i].rank);        		
+        	}
+        }
+        
     }
 }

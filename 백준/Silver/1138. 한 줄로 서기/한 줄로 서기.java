@@ -47,6 +47,10 @@ public class Main {
 		StringBuilder sb = new StringBuilder();
 		
 		for (int i = 1; i <= N; i++) {
+			if (i == N) {
+				sb.append(rank[i]);
+				break;
+			}
 			sb.append(rank[i]).append(" ");
 		}
 		
